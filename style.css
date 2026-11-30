@@ -1,0 +1,137 @@
+.navbar{
+     height: 90px;
+    background-color: #0b1220;
+    color: #cbd5e1;
+    display: flex;
+    justify-content: space-between;
+    
+    list-style: none;
+   
+}
+.header{
+    
+   color:#ffffff;
+    font-weight: bold;
+    margin-left: 20px;
+    margin-top: 20px;
+    text-transform: uppercase;
+    border-radius: none;
+
+}
+.nav{
+    color:#ffffff;
+    display: flex;
+    justify-content: space-between;
+    margin-right: 20px;
+    margin-top: 10px;
+}
+
+#home{
+    background-color:#1e293b;
+    text-decoration: none;
+    color: #cbd5e1;
+    font-weight: bold;
+    margin-right: 20px;
+    width:400px;
+    border:1px solid #334155;
+    border-radius:12px;
+    margin-top:20px;
+}
+.text{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+}
+#about{
+    background-color:#1e293b;
+    text-decoration: none;
+    color: #cbd5e1;
+    font-weight: bold;
+    margin-right: 20px;
+    width:400px;
+    border:1px solid #334155;
+    border-radius:12px;
+    gap: 3px;
+}
+.divider{
+    height:2px;
+    border:none;
+    margin: 30px auto;
+    width:60%;
+    background-color:linear-gradient(90deg, transparent,#22d3ee,transparent);
+}
+.low{
+    background-color:linear-gradient(90deg,#22d3ee,#4ade80);
+    background-clip: text;
+    text-align: center;
+    font-size: 25px;
+    
+}
+#Myskills{
+    background-color:#1e293b;
+    text-decoration: none;
+    color: #cbd5e1;
+    font-weight: bold;
+    margin-right: 20px;
+    width:400px;
+    border:1px solid #334155;
+    border-radius:12px;
+}
+.mamba{
+    display: flex;
+    justify-content: space-between;
+    padding:8px;
+    margin-bottom:6px;
+    background-color:#1e293b;
+    border-radius:8px;
+    transition:0.3s;
+}
+.mamba:hover{
+    background-color:#334155;
+    transform:translateX(5px);
+}
+#projects{
+    background-color:#1e293b;
+    text-decoration: none;
+    color: #cbd5e1;
+    font-weight: bold;
+    margin-right: 20px;
+    width:400px;
+    border:1px solid #334155;
+    border-radius:12px;
+}
+.project{
+    display: flex;
+    justify-content: space-between;
+    padding:8px;
+    margin-bottom:6px;
+    background-color:#1e293b;
+    border-radius:8px;
+    transition:0.3s;
+}
+#contact{
+    background-color:#1e293b;
+    text-decoration: none;
+    color: #cbd5e1;
+    font-weight: bold;
+    margin-right: 20px;
+    width:400px;
+    border:1px solid #334155;
+    border-radius:12px;
+}
+.top{
+   
+    border:1px solid white;
+
+}
+.bottom{
+    border:1px solid white;
+}
+.Right{ 
+    background-image:url(short1.jpg);
+    background-size:cover;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+}
