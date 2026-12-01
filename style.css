@@ -121,17 +121,29 @@
 }
 .top{
    
-    border:1px solid white;
+    border: 0.2px solid white;
+    border-radius: 5px;
 
 }
 .bottom{
-    border:1px solid white;
+    border: 0.2px solid white;
+    border-radius: 5px;
 }
-.Right{ 
-    background-image:url(short1.jpg);
-    background-size:cover;
-    display:flex;
-    justify-content: center;
-    align-items: center;
 
+
+.left{
+    float: right;
+    width: 300px;
+    height: 300px;
+    margin-top: 200px;
+    margin-right: 200px;
+    object-fit: cover;
+    display:flex;
+    flex-direction: column;
+}
+.image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20%;
 }
